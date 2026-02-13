@@ -1,0 +1,433 @@
+/* practice4-list.css */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;  /* 브라우저 중앙 정렬 */
+}
+
+.zzim .two-col {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: flex-start;
+    gap: 40px;
+    margin-left: 120px;
+}
+
+/* 찜리스트 (왼쪽) ****************************************************************/
+.zzim-title {
+	margin: 0 50px;
+    transform: translateX(40%);
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.zzim .practice-card-list {
+    flex: 0 0 60%;  /* 6 */
+    min-width: 0;  /* flexbox 축소 허용 */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.zzim .practice-card-list .practice-card {
+    border-radius: 16px;
+    background: #fff;
+    overflow: hidden;
+    padding-bottom: 12px;
+}
+
+.zzim .practice-card-list .card-bordered {
+    border: 1px solid #e5e5ff;
+    height: 300px;
+}
+
+.zzim .practice-card-list .practice-card .practice-card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.zzim .practice-card-list .practice-card .practice-card-body {
+    padding: 12px 16px 5px;
+}
+
+.zzim .practice-card-list .practice-card .practice-card-body .practice-card-title {
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.zzim .practice-card-list .practice-card .practice-card-body .practice-card-meta {
+    font-size: 12px;
+    color: #7a7a7a;
+    margin-bottom: 6px;
+}
+
+.zzim .practice-card-list .practice-card .practice-card-body .practice-card-price {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.zzim .practice-card-list .practice-card .practice-card-body .practice-card-price .price-highlight {
+    color: #7a4eff;
+}
+
+.zzim .practice-card-list .practice-card .practice-card-body .practice-card-price .price-sub {
+    font-weight: 500;
+    color: #666;
+}
+
+
+.zzim .practice-card-list .practice-card .card-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 16px;
+}
+
+
+/* 연습실후보 (오른쪽) ****************************************************************/
+.zzim .fav-panel {
+    flex: 0 0 40%;  /* 4 */
+    min-width: 0;
+    margin: 0 20px 0 10px;
+}
+
+.zzim .fav-panel .fav-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 10px 70px 12px;
+}
+
+.zzim .fav-panel .fav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.zzim .fav-panel .fav-list .fav-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.zzim .fav-panel .fav-list .fav-item .fav-item-title {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.zzim .fav-panel .fav-list .fav-item .fav-item-meta {
+    font-size: 14px;
+}
+
+.zzim .fav-panel .fav-list .fav-item .fav-item-meta .fav-time,
+.zzim .fav-panel .fav-list .fav-item .fav-item-meta .fav-duration {
+    color: #7a4eff;
+    font-weight: 700;
+    margin-left: 6px;
+}
+
+
+.zzim .fav-panel .fav-list .fav-item .fav-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.zzim .fav-panel .fav-list .fav-item .fav-right .fav-hot {
+    font-size: 16px;
+}
+
+.zzim .fav-panel .fav-list .fav-item .fav-right .fav-price {
+    font-weight: 700;
+}
+
+/* 버튼영역 (하단) ****************************************************************/
+.zzim .cta-row {
+    display: flex;
+    gap: 12px;
+    margin: 10px auto 24px;
+    justify-content: center;
+    margin-left: 300px;
+}
+
+.zzim .cta-row .btn-primary {
+    width: 120px;
+    background: #7a4eff;
+    color: #fff;
+    border-color: #7a4eff;
+    border-radius: 24px;
+    padding: 10px 0;
+    font-weight: 700;
+}
+
+.zzim .cta-row .btn-pill {
+    width: 120px;
+    border-radius: 24px;
+    padding: 10px 0;
+    height: 36px;
+}
+
+
+
+/* 모달영역 ****************************************************************/
+
+#scheduleModal.sched-overlay {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1000;
+}
+
+#scheduleModal .sched-modal {
+    width: 360px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 18px 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+#scheduleModal .sched-modal .sched-month {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+#scheduleModal .sched-modal .sched-month .sched-title {
+    font-weight: 700;
+}
+
+#scheduleModal .sched-modal .sched-month .sched-nav {
+    border: 0;
+    background: #f2f1f8;
+    border-radius: 8px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+}
+
+#scheduleModal .sched-modal .sched-week {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    font-size: 12px;
+    color: #9a96b6;
+    margin: 8px 6px 6px;
+}
+
+
+#scheduleModal .sched-modal .sched-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    margin: 0 6px 10px;
+}
+
+#scheduleModal .sched-modal .sched-days span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 28px;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+#scheduleModal .sched-modal .sched-days span.muted {
+    opacity: 0.35;
+}
+
+#scheduleModal .sched-modal .sched-days span.today {
+    outline: 2px solid #e5e1ff;
+}
+
+#scheduleModal .sched-modal .sched-days span.picked {
+    background: #5e46ff;
+    color: #f1edff;
+    font-weight: 700;
+}
+
+
+#scheduleModal .sched-modal .sched-slots {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 6px 0 10px;
+    transition: opacity 0.2s ease-in-out;
+}
+
+#scheduleModal .sched-modal .sched-slots.fading {
+  opacity: 0.3;
+}
+
+#scheduleModal .sched-modal .sched-slots .slot {
+    background: #eee8ff;
+    border-radius: 12px;
+    text-align: center;
+    padding: 10px 2px;
+    cursor: pointer;
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+#scheduleModal .sched-modal .sched-slots .slot.reserv {
+    background: #dddddd;
+}
+
+
+#scheduleModal .sched-modal .sched-slots .slot span {
+    display: block;
+    font-size: 11px;
+    opacity: 0.8;
+    margin-top: 2px;
+}
+
+#scheduleModal .sched-modal .sched-slots .slot.selected {
+    background: #5e46ff;
+    color: #fff;
+}
+
+#scheduleModal .sched-modal .sched-slots .slot.disabled {
+    background: #e9e6f3;
+    color: #aaa;
+    cursor: not-allowed;
+}
+
+#scheduleModal .sched-modal .sched-summary {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 6px 0 12px;
+}
+
+#scheduleModal .sched-modal .sched-summary .label {
+    font-weight: 800;
+    font-size: 12px;
+}
+
+#scheduleModal .sched-modal .sched-summary .rows {
+    display: flex;
+    gap: 16px;
+    font-size: 14px;
+}
+
+#scheduleModal .sched-modal .sched-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+#scheduleModal .sched-modal .sched-actions .btn {
+    border: 1px solid #e4e2ef;
+    border-radius: 24px;
+    padding: 10px 18px;
+    background: #fff;
+    cursor: pointer;
+}
+
+#scheduleModal .sched-modal .sched-actions .btn.primary {
+    background: #7a4eff;
+    border-color: #7a4eff;
+    color: #fff;
+    font-weight: 700;
+}
+
+
+
+/* 버튼(공통) ****************************************************************/
+.zzim .btn-like {
+    background-color: #ffcd00;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border: none;
+    padding: 10px 30px;
+    min-width: 100px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    text-align: center;
+    line-height: 17px;
+}
+
+.zzim .btn-like:hover {
+    background-color: #f5b800;
+}
+
+.zzim .card-actions .btn-pill-sm,
+.zzim .cta-row .btn-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    box-sizing: border-box;
+}
+
+
+.zzim .btn-pill-sm {
+    border-radius: 20px;
+    padding: 8px 14px;
+    height: 30px;
+}
+
+.zzim .btn-pill-sm.btn-like {
+    padding: 8px 18px;
+}
+
+.zzim .btn-primary {
+    width: 120px;
+    background: #7a4eff;
+    color: #fff;
+    border-color: #7a4eff;
+    border-radius: 24px;
+    padding: 10px 0;
+    font-weight: 700;
+}
+
+.zzim .btn-primary:hover {
+    background: #5e36c8; /* hover 시 살짝 어둡게 */
+}
+
+
+.zzim .btn-pill {
+    width: 120px;
+    border-radius: 24px;
+    padding: 10px 0;
+    height: 36px;
+}
+
+/* 삭제 버튼 */
+.zzim .btn-remove-fav {
+    margin-left: 8px;
+    background: #f33;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 2px 6px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.zzim .btn-remove-fav:hover {
+    background: #d22; /* hover 시 살짝 어둡게 */
+}
+
+

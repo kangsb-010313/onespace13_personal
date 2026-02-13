@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE configuration PUBLIC "-//mybatis.org//DTD Config 3.0//EN" "http://mybatis.org/dtd/mybatis-3-config.dtd">
+
+<configuration>
+
+    <typeAliases>
+    </typeAliases>
+    
+    <mappers>
+        <mapper resource="mybatis/mappers/user.xml" />
+        <mapper resource="mybatis/mappers/teampage.xml" />
+        <mapper resource="mybatis/mappers/host.xml" />
+        <mapper resource="mybatis/mappers/perforinfo.xml" />
+        <mapper resource="mybatis/mappers/practiceroom.xml" />
+        <mapper resource="mybatis/mappers/pride.xml" />
+        <mapper resource="mybatis/mappers/room.xml" />
+        
+    </mappers>
+    
+</configuration>

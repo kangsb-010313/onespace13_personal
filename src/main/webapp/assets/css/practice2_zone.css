@@ -1,0 +1,265 @@
+/* practice2_zone.css */
+
+
+/*상단 소제목 영역******************************/
+.title-box{
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	margin-bottom: 26px;
+}
+
+.title-box .page-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: #000;
+}
+
+
+.title-box .btn-list:hover {
+    background-color: #5f3ccc;
+    color: #fff;
+    border-color: #5f3ccc;
+} 
+
+/* 찜리스트 버튼 (상단) */
+.title-box .btn-list {
+	height: 40px;
+    width: 100px;
+ 	background-color: #fff;
+    border: 1.5px solid #7a4eff;
+	border-radius: 50px;
+	font-size: 13px;
+    color: #7a4eff;
+    font-weight: 700;
+    cursor: pointer;
+}
+.btn-list {
+    background: #fff;
+    color: #7a4eff;
+    border: 1.5px solid #7a4eff;
+    font-weight: 700;
+    border-radius: 24px;
+    font-size: 13px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+    white-space: nowrap;
+}
+
+/*연습실상세(zone)******************************/
+.zone {
+	margin-bottom: 20px;
+	
+}
+.zone .two-col {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.zone .zone-detail {
+    flex: 1;
+    min-width: 0;
+    max-width: 750px;
+}
+
+/* 공간 상세 */
+.zone .main-photo {
+    width: 800px;
+    height: 450px;
+    border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(229,225,250,0.44);
+    object-fit: cover;
+    margin-bottom: 30px;
+    margin-top: 24px;
+    display: block;
+}
+
+.zone .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 22px 0 10px;
+}
+
+.zone .section-subtitle {
+    font-size: 15px;
+    color: #666;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.zone .desc-box {
+    background: #faf9ff;
+    border-radius: 12px;
+    padding: 20px;
+    font-size: 15px;
+    color: #222;
+    margin-bottom: 16px;
+    box-shadow: 0 3px 12px rgba(239,234,255,0.2);
+    white-space: pre-line;
+}
+
+.zone .address {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 8px 0 16px;
+}
+
+.zone .map-wrap #map {
+    width: 100%;
+    height: 400px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* 오른쪽 방 목록 */
+.zone .zone-right {
+    width: 300px;
+    flex: 0 0 350px;
+}
+
+.zone .practice-card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+}
+
+.zone .practice-card {
+    background: #fff;
+    border: 1px solid #dcd9f9;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.zone .practice-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(101,88,199,0.06);
+}
+
+.zone .room-thumb {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+.zone .practice-card-body {
+    padding: 12px 16px 8px;
+}
+
+/* 카드 제목 */
+.zone .practice-card-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #15123a;
+    margin-bottom: 6px;
+    letter-spacing: -0.5px;
+}
+
+/* 카드 메타 */
+.zone .practice-card-meta {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 6px;
+}
+
+/* 좋아요(♡) 표시도 정돈 */
+.zone .room-like {
+    font-size: 13px;
+    color: #444;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* 찜리스트 버튼 (상단) */
+.zone .btn-list {
+    background: #fff;
+    color: #7a4eff;
+    border: 1.5px solid #7a4eff;
+    font-weight: 700;
+    border-radius: 24px;
+    font-size: 13px;
+    padding: 6px 18px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.zone .btn-list:hover {
+    background: #5f3ccc;
+    color: #fff;
+    border-color: #5f3ccc;
+}
+.zone .filter-bar {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;  /* 오른쪽 정렬 */
+    margin-bottom: 14px;
+    padding-right: 30px;        /* 우측 여백 조금 더 */
+}
+
+/* 개별 방 카드 */
+.room-card {
+    background: #fff;
+    border: 1px solid #dcd9f9;
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 0;
+    width: 100%;
+    height: 230px;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease;
+    margin-top: 24px;
+}
+
+.room-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(101,88,199,0.06);
+}
+
+/* 썸네일 영역 */
+.room-thumb-wrap {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+}
+
+.room-thumb {
+    display: block;
+    width: 100%;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 12px 11px 0 0;
+}
+
+/* 카드 하단 정보 행 */
+.room-bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+    gap: 20px;
+}
+
+/* 이미지 안의 room-title을 사진 밖으로 */
+.zone .room-thumb-wrap {
+    position: relative;
+}
+
+.zone .room-title {
+    position: static;
+    padding: 8px 12px 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #15123a;
+}
+

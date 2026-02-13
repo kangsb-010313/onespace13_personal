@@ -1,0 +1,299 @@
+/* practice3-room.css */
+
+/*상단 소제목 영역******************************/
+.title-box{
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 26px;
+}
+
+.title-box .page-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: #000;
+}
+
+.title-box .btn-list:hover {
+    background-color: #5f3ccc;
+    color: #fff;
+    border-color: #5f3ccc;
+} 
+
+/* 찜리스트 버튼 (상단) */
+.title-box .btn-list {
+	height: 40px;
+    width: 100px;
+ 	background-color: #fff;
+    border: 1.5px solid #7a4eff;
+	border-radius: 50px;
+	font-size: 13px;
+    color: #7a4eff;
+    font-weight: 700;
+    padding: 6px 18px;
+    cursor: pointer;
+    transform: translateX(1px)
+}
+
+
+.wrap {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    align-items: flex-end;
+    padding: 0;
+    margin-bottom: 40px;
+    width: 100%;
+}
+.header-inner {
+	padding-top: 10px;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+    color: #6a62e4;
+    letter-spacing: -2px;
+    white-space: nowrap;
+    margin-right: 30px;
+}
+
+.right-menu {
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    margin-right: 24px;
+    margin-left: 20px;
+}
+
+.right-menu .btn,
+.right-menu .btn-outline {
+    border: none;
+    border-radius: 30px;
+    font-size: 12px;
+    padding: 10px 30px;
+    font-weight: 600;
+    cursor: pointer;
+    background: #fff;
+    color: #7a4eff;
+    border: 1.5px solid #7a4eff;
+    transition: background 0.15s, color 0.15s;
+}
+
+.right-menu .btn {
+    background: #7a4eff;
+    color: #fff;
+    border: none;
+    font-weight: 700;
+}
+
+.right-menu .btn:hover,
+.right-menu .btn-outline:hover {
+    background: #5f3ccc;
+    color: #fff;
+    border-color: #5f3ccc;
+}
+
+.btn-outline.active {
+    background-color: #6a62e4;
+    color: white;
+}
+
+.team-like-row .btn-outline,
+.team-like-row .btn-like {
+    height: 35px;
+    width: 120px;
+    box-sizing: border-box;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.btn-like {
+    background-color: #ffcd00;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border: none;
+    padding: 6px 30px 4px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    text-align: center;
+    line-height: 1.8;
+    min-width: auto;
+}
+
+.btn-like:hover {
+    background-color: #f5b800;
+}
+
+
+footer {
+    flex-shrink: 0;
+    background: #f5f3f3;
+    padding: 18px 0 8px 0;
+    font-size: 13px;
+    color: #888;
+    border-top: 1.6px solid #e3e3e3;
+    width: 100%;
+    margin-top: 45px;
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 18px;
+}
+
+.footer-row-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 7px;
+}
+
+.footer-brand {
+    color: #6a62e4;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: -1px;
+    margin-right: 7px;
+}
+
+.footer-row-mid {
+    margin: 8px 0 7px 0;
+    line-height: 1.8;
+    color: #555;
+    font-size: 11px;
+    text-align: left;
+}
+
+.footer-row-bottom {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 7px;
+}
+
+.footer-copyright {
+    font-size: 12px;
+    color: #888;
+}
+
+.detail-container {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+    padding: 24px 0;
+}
+
+.left-col {
+    flex: 1 1 60%;
+}
+
+.right-col {
+    width: 320px;
+    flex: 0 0 320px;
+}
+
+.main-photo {
+    width: 100%;
+    height: 450px;
+    border-radius: 12px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+    background-repeat: no-repeat;
+    background-position: center;   /* 기본은 중앙 정렬 */
+    background-size: cover;        /* 기본은 전체 이미지 표시 */
+}
+
+.thumb-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+    align-items: stretch;
+}
+
+.thumb-quad {
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: cover
+}
+
+.quad-tl {
+    background-position: 0% 0%;
+}
+
+.quad-tr {
+    background-position: 100% 0%;
+}
+
+.quad-bl {
+    background-position: 0% 100%;
+}
+
+.quad-br {
+    background-position: 100% 100%;
+}
+
+.thumb-quad.active {
+    outline: 3px solid rgba(95, 60, 204, 0.12);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.room-info-card {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.room-info-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+}
+
+.room-info-text {
+    color: #333;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.team-like-list {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.team-like-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.placeholder {
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #bbb;
+}
+
+
+
+
